@@ -27,7 +27,7 @@ public:
         : name(name), type(type), definition(definition) {}
         
     // getters only because they are read only
-    // Getter for the word's name
+    // Getter for the word's name,
     string getName() const { return name; }
 
     // Getter for the word's type
