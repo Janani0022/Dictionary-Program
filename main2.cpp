@@ -10,7 +10,7 @@
 int main() {
     // Seed the random number generator with the current time
     srand(static_cast<unsigned int>(time(nullptr)));
-
+//  unsigned int- can only store zero or positive values (no negative numbers).
     // Create an instance of the ImprovedDictionary class
     ImprovedDictionary dictionary;
 

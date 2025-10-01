@@ -5,7 +5,8 @@
 #include <cstdlib> // For random number generation
 #include <ctime> // For seeding random number generator
 
-using namespace std;
+using namespace std; 
+// standard namespace.
 
 // Struct to hold word information
 struct Word {

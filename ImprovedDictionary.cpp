@@ -94,9 +94,9 @@ void ImprovedDictionary::calculateCharProbabilities(const string& text) {
 // Generates text based on calculated character probabilities
 string ImprovedDictionary::generateText(int sentenceCount, int wordsPerSentence, int wordLength, const string& startingPair) {
     string result;
-    string currentPair = startingPair;
-    random_device rd;
-    mt19937 gen(rd());
+    string currentPair = startingPair; // Starting pair of characters
+    random_device rd; // Random device for seeding
+    mt19937 gen(rd()); // Random number generator
     uniform_int_distribution<> dis('a', 'z'); // Distribution for random lowercase letters
 
     // Generate sentences and words based on the specified parameters

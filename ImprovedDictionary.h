@@ -8,7 +8,7 @@
 #define IMPROVEDDICTIONARY_H
 
 #include "Dictionary.h"
-#include <map>
+#include <map>  //is used to store character probabilities for text generation
 #include <string>
 
 using namespace std;

@@ -25,7 +25,8 @@ public:
     // Parameterized constructor to initialize a Word object
     Word(const string& name, const string& type, const string& definition)
         : name(name), type(type), definition(definition) {}
-
+        
+    // getters only because they are read only
     // Getter for the word's name
     string getName() const { return name; }
 
